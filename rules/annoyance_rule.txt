@@ -35,6 +35,7 @@ linuxhint.com,opensourceforu.com##.author-box
 
 ! B.
 dev.funkwhale.audio,framagit.org,gitlab.com##.broadcast-wrapper
+hellenic-hd.cc,infinityhd.net,myfunzone.org,sextorrent.myds.me,thorhub.eu,torrenthaven.org##.blocks__news
 
 ! C.
 /copyright.js$script
@@ -44,6 +45,7 @@ dev.funkwhale.audio,framagit.org,gitlab.com##.content-block.landing.bordered-box
 ! D.
 dev.funkwhale.audio,framagit.org,gitlab.com##.d-flex.js-broadcast-notification-100719.broadcast-notification-message
 dr.dk##.dre-read-more-link
+##a[href="/donate"], a[href="/donating"], a[href="/donatings"], a[href="/donation"], a[href="/donations"]
 
 ! E.
 
@@ -51,8 +53,10 @@ dr.dk##.dre-read-more-link
 dev.funkwhale.audio,framagit.org,gitlab.com##.flash-alert
 dev.funkwhale.audio,framagit.org,gitlab.com##.flash-notice
 duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##.footer
+hellenic-hd.cc,infinityhd.net,myfunzone.org,sextorrent.myds.me,thorhub.eu,torrenthaven.org##.footer__sub-footer
 
 ! G.
+##a[href="/games"], a[href^="/games/"]
 dev.funkwhale.audio,framagit.org,gitlab.com##.gl-banner-introduction
 dev.funkwhale.audio,framagit.org,gitlab.com##.gl-banner.js-autodevops-banner
 dev.funkwhale.audio,framagit.org,gitlab.com##.gl-card
@@ -75,6 +79,7 @@ duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##.
 duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##[class*="js-text-promo"]
 
 ! K.
+##[href="https://ko-fi.com/myfunzone"]
 
 ! L.
 duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##li.zcm__item:nth-of-type(4)
@@ -83,16 +88,17 @@ duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##l
 /lite$elemhide?$domain=duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion|duckduckgo.com
 
 ! M.
-/m.js?*^cb=ddg_spice_amazon^?$domain=duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion|duckduckgo.com
 /m.js?$domain=duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion|duckduckgo.com?$domain=duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion|duckduckgo.com
+/m.js?*^cb=ddg_spice_amazon^?$domain=duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion|duckduckgo.com
 answear.ua,bournemouthecho.co.uk,businessoffashion.com,dharma-production.com,jobomas.com,longreads.com,patient.info,tuaw.com,vogue.com,voyages-sncf.com,xconfessions.com##.modal
 dev.funkwhale.audio,framagit.org,gitlab.com##.mb-2.flash-notice
-duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##.module--carousel
-duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##.module--images
 duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion###m1-0
 duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion###m2-0
 duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion###m5-0
+duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##.module--carousel
+duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##.module--images
 duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##m4-0
+hellenic-hd.cc,infinityhd.net,myfunzone.org,sextorrent.myds.me,thorhub.eu,torrenthaven.org##.meta__letterboxd
 
 ! N.
 !joyourself.com,liveprivates.com,lsawards.com,maturescam.com,mycams.com,mytrannycams.com,livesexasian.com,cameraboys.com,livesex.com##.notifier-wrapper
@@ -125,6 +131,8 @@ duckduckgo.com,duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion##.
 ! S.
 /share/spice/amazon/$domain=duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion?$domain=duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion|duckduckgo.com
 dharma-production.com##.subscribe
+hellenic-hd.cc,infinityhd.net,myfunzone.org,sextorrent.myds.me,thorhub.eu,torrenthaven.org##.show-trailer
+hellenic-hd.cc,infinityhd.net,myfunzone.org,sextorrent.myds.me,thorhub.eu,torrenthaven.org##.special-event-alert
 
 ! T.
 /t/*$important?$domain=duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion|duckduckgo.com
@@ -133,6 +141,7 @@ dev.funkwhale.audio,framagit.org,gitlab.com##.trial-link
 ! U.
 
 ! V.
+##[href^="https://shadow.vip3ra.org/"]
 
 ! W.
 

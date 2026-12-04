@@ -71,6 +71,7 @@ bitbucket.org##.e1sgjb1l0.css-s1rlud
 ! H.
 
 ! I.
+@@||i.ibb.co/JDCgTmD/Torrenthaven-logo-v2.png$image,domain=torrenthaven.org
 @@||i.imgbox.com^$document,domain=i.imgbox.com
 @@||i.imgbox.com^$image,domain=forum.drunkenstepfather.com
 @@||i.imgur.com^$domain=i.imgur.com

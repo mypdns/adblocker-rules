@@ -118,10 +118,15 @@ gumtree.com##.fixed-bottom.gdpr-banner.notification
 webrtc.github.io/adapter/adapter-latest.js
 
 ! H.
-||harald-nyborg.dk/assets/webshop-images/campaigns/weekly/banners/*$image
 harald-nyborg.dk##.frontpage-promotion
+hellenic-hd.cc##.hhd-radio-panel
+hellenic-hd.cc##.neon-clock-container
+hellenic-hd.cc##.oe-marquee-container
+hellenic-hd.cc##[href^="https://billing.appbox.co/"]
+hellenic-hd.cc##li.top-nav__dropdown:nth-of-type(7)
 hjbib.dk###sliding-popup
 hjbib.dk##.external.ask-vopros-tab
+||harald-nyborg.dk/assets/webshop-images/campaigns/weekly/banners/*$image
 
 ! I.
 ||internettraffic.com^
@@ -162,6 +167,20 @@ koditips.com##p:nth-of-type(2)
 linuxhint.com##.cpro-open
 
 ! M.
+myfunzone.org###dw-fab
+myfunzone.org###mfz-goal-header-v102
+myfunzone.org###mfz-winter-decor
+myfunzone.org###themes-banner
+myfunzone.org###themes-popup
+myfunzone.org##.custom-admin-buttons
+myfunzone.org##.mfz-games-premium
+myfunzone.org##.mfz-newsbar
+myfunzone.org##.nb--trailer.nb
+myfunzone.org##a.nav-chip:nth-of-type(1)
+myfunzone.org##a.nav-chip:nth-of-type(2)
+myfunzone.org##a.nav-chip:nth-of-type(3)
+myfunzone.org##li.form__group--short-horizontal.form__group:nth-of-type(2)
+myfunzone.org##li.form__group--short-horizontal.form__group:nth-of-type(3)
 ||media-amazon.com/images/*/imdb/images-*/android-mobile-*.png$important
 ||media-amazon.com/images/*/imdb/images-*/favicon*.png$important
 
@@ -179,17 +198,26 @@ forum.opnsense.org##.news
 
 ! S.
 scandalplanet.com###get-full-access
+sextorrent.myds.me##.footer__partner-banner
+sextorrent.myds.me##.sextorrent-home__hero
+sextorrent.myds.me##.sextorrent-partner-banners
+sextorrent.myds.me##[src^="https://red-angel.net/"]
+sextorrent.myds.me##li.top-nav__dropdown:nth-of-type(5)
+sextorrent.myds.me##li.top-nav__dropdown:nth-of-type(6)
 startpage.com##.pp-dropdown
 
 ! T.
 ||tv2net.zendesk.com^$script
 themoviedb.org##[class*="recommendations"]
-
+thorhub.eu##.ta-browser
 tumblr.com###glass-container
 twitch.tv##.channel-panels-container
 twitch.tv##.extension-view__iframe
 twitch.tv##.front-page-carousel
 twitter.com##.r-184en5c.r-ipm5af.r-zchlnj.r-u8s1d.r-1d2f490
+torrenthaven.org##.th-browser
+torrenthaven.org##.th-category-browser
+torrenthaven.org##.th-donation-banner-link
 
 ! U.
 ||uniregistry.com/market/domain/$1p
