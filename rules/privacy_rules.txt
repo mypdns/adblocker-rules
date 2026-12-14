@@ -154,7 +154,7 @@ serverfault.com,superuser.com,stackoverflow.com,askubuntu.com,stackexchange.com#
 /swell-ct-pv^
 /tracker/socket$websocket
 adultdvdempire.com##.site__beacon
-supported-browser-check.js
+/supported-browser-check.js
 ||simply.com$3p
 ||smetrics.*^
 
